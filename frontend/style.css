@@ -1,0 +1,249 @@
+body {
+    background-color:
+        #f4f4f4;
+    font-family:
+        Arial, sans-serif;
+}
+
+header {
+    background:
+        #1e293b;
+    color:
+        white;
+    padding:
+        20px;
+    text-align:
+        center;
+}
+
+/* ─ Hour 2: Navigation ─ */
+nav {
+    background:
+        #1e293b;
+    padding:
+        15px;
+    text-align:
+        center;
+}
+
+nav a {
+    color:
+        white;
+    text-decoration:
+        none;
+    margin:
+        15px;
+}
+
+nav a:hover {
+    color:
+        #facc15;
+}
+
+/* ─ Hour 2: Hero Section ─ */
+.hero {
+    text-align:
+        center;
+    padding:
+        60px;
+}
+
+.hero-image {
+    width:
+        100%;
+    height:
+        auto;
+}
+
+.hero h2 {
+    color:
+        #2563eb;
+    font-size:
+        40px;
+}
+
+.hero p {
+    margin-top:
+        20px;
+    font-size:
+        18px;
+}
+
+/* ─ Hour 2: CTA Button ─ */
+.btn {
+    background:
+        #2563eb;
+    color:
+        white;
+    border:
+        none;
+    padding:
+        12px 25px;
+    margin-top:
+        20px;
+    cursor:
+        pointer;
+}
+
+.btn:hover {
+    background:
+        pink;
+}
+
+.about {
+    background:
+        white;
+    margin:
+        30px;
+    padding:
+        30px;
+}
+
+.course-container {
+    display:
+        flex;
+    justify-content:
+        center;
+    gap:
+        25px;
+    flex-wrap:
+        wrap;
+}
+
+.card {
+    width:
+        260px;
+    padding:
+        20px;
+    background:
+        lightblue;
+    border-radius:
+        10px;
+    box-shadow:
+        0 0 10px rgba(0, 0, 0, .2);
+    transition:
+        .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px)
+}
+
+footer {
+    background:
+        #1e293b;
+    color:
+        white;
+    text-align:
+        center;
+    padding:
+        20px;
+    margin-top:
+        40px;
+}
+
+/* Different bg colours per card */
+.card.bootstrap {
+    background:
+        pink;
+}
+
+.card.node {
+    background:
+        #dcfce7;
+}
+
+/* Rounded button */
+.btn {
+    border-radius:
+        25px;
+}
+
+.student-card {
+    background:
+        #ffffff;
+    border:
+        2px solid #e8e8e8;
+    border-radius:
+        16px;
+    padding:
+        20px;
+    margin:
+        16px;
+    width:
+        200px;
+    text-align:
+        center;
+}
+
+section {
+    display: flex;
+    gap: 20px;
+    /* space between cards */
+    justify-content: center;
+    /* center them horizontally */
+    align-items: flex-start;
+    /* align cards at the top */
+}
+
+.student-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    border-radius: 10px;
+    width: 250px;
+    /* fixed width for consistency */
+    text-align: center;
+}
+
+.stu:hover {
+    transform:
+        translateY(-5px);
+}
+
+.hero h2 {
+    font-size:
+        42px;
+}
+
+@media (max-width: 768px) {
+    .hero {
+padding: 30px;
+}
+
+    /* 1. Hero heading */
+    .hero h2 {
+        font-size:
+            28px;
+    }
+
+    /* 2. Navbar stacks */
+    nav {
+        flex-direction:
+            column;
+    }
+
+    /* 3. Course cards full-width */
+    .card {
+        width:
+            100%;
+    }
+.hero p {
+font-size: 16px;
+}
+    /* 4. Feature cards full-width */
+    .feature {
+        width:
+            100%;
+    }
+    .btn {
+width: 100%;
+}
+.about {
+margin: 15px;
+padding: 20px;
+}
+/* Footer text */
+footer {
+font-size: 14px;
+}
+}
